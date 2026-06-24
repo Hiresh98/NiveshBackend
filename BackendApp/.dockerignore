@@ -1,0 +1,21 @@
+node_modules
+dist
+coverage
+npm-debug.log*
+
+# Env files (never bake secrets into the image)
+.env
+.env.*
+!.env.example
+
+# Local / VCS / editor
+.git
+.gitignore
+*.log
+.DS_Store
+Dockerfile
+.dockerignore
+README.md
+
+# Tests
+**/*.test.ts

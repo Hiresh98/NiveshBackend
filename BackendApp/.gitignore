@@ -1,0 +1,14 @@
+node_modules
+dist
+coverage
+
+# Env (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Prisma local
+prisma/*.db
+
+*.log
+.DS_Store
